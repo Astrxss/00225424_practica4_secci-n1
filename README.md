@@ -1,0 +1,5 @@
+## Preguntas (páginas 8 y 9)
+# 1. ¿Qué ocurre en cada caso presentado con los operadores y por qué JS me permite esto? 
+En javascript signo '+' sirve para sumar numeros o conectar cadenas de caracteres a diferencia de un lenguaje de programacion como c++ o java que esto ocacionaria que el un programa se rompa, lo que hara javascript es conectarlos como si ambos fueran una cadena de caracteres como el ejemplo de de la linea en donde suman '1' + 1 en ves de que retorne un 2 retornara un string de '11'. 
+# 2. ¿El comportamiento de los flujos de control es similar a otros lenguajes y ambientes de desarrollo?
+Si, los if, else, for, while y switch son muy parecidos a los lenguajes de programacion como Java y C++ con la diferencia es que en javascript es mas flexible a comparacion de los otros lenguaje de programacion.
